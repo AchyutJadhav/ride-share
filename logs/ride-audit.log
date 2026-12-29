@@ -1,0 +1,6 @@
+2026-12-29 08:30:21 INFO  Starting RideShareSpringBootApplication using Java 21.0.7 with PID 5964 (D:\Springboot\ride-share-spring-boot\target\classes started by achyu in D:\Springboot\ride-share-spring-boot)
+2026-12-29 08:30:21 INFO  No active profile set, falling back to 1 default profile: "default"
+2026-12-29 08:30:27 INFO  [POST-CONSTRUCT] RideDispatcherService ready for city: 25.0 (Booking fee: ₹{})Navi Mumabai
+2026-12-29 08:30:27 INFO  Started RideShareSpringBootApplication in 7.123 seconds (process running for 8.337)
+2026-12-29 08:31:08 INFO  [LAZY INIT] SurgePricingEngine initialized with 1.5x multiplier...
+2026-12-29 08:31:08 INFO  [AUDIT] Saved ride ticket cd57a879 (Auto Rickshaw) for ₹253.5
