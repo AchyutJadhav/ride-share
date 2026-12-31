@@ -17,8 +17,10 @@ import com.example.ridesharespringboot.dto.RideBookingRequest;
 import com.example.ridesharespringboot.model.RideTicket;
 import com.example.ridesharespringboot.service.RideDispatcherService;
 
+import jakarta.validation.Valid;
+
 @RestController
-@RequestMapping("/api/")
+@RequestMapping("/api/ride")
 
 public class RideController {
     public final RideDispatcherService rideDispatcherService;
@@ -27,14 +29,14 @@ public class RideController {
         this.rideDispatcherService = rideDispatcherService;
     }
 
-    @PostMapping("book")
-    public ResponseEntity<RideTicket> bookRide(@RequestBody RideBookingRequest request) {
+    @PostMapping
+    public ResponseEntity<RideTicket> bookRide(@Valid @RequestBody RideBookingRequest request) {
         RideTicket ticket = rideDispatcherService.bookRide(request.mode(), request.distanceKm(), request.peakHour());
 
         return ResponseEntity.status(HttpStatus.CREATED).body(ticket);
     }
 
-    @GetMapping("rides")
+    @GetMapping
     public ResponseEntity<List<RideTicket>> getAllRides(
             @RequestParam(required = false) String vehicleType,
             @RequestParam(required = false) Double minFare) {
@@ -49,16 +51,15 @@ public class RideController {
         return ResponseEntity.ok(rideDispatcherService.getAllBookedRides());
     }
 
-    @GetMapping("ride/{ticketId}")
+    @GetMapping("{ticketId}")
     public ResponseEntity<RideTicket> getRideById(@PathVariable String ticketId) {
-        return rideDispatcherService.getRideById(ticketId).map(ResponseEntity::ok)
-                .orElse(ResponseEntity.notFound().build());
+        return ResponseEntity.ok(rideDispatcherService.getRideById(ticketId));
     }
 
-    @DeleteMapping("ride/{ticketId}")
+    @DeleteMapping("{ticketId}")
     public ResponseEntity<Void> cancelRide(
             @PathVariable String ticketId) {
-        return rideDispatcherService.cancelRide(ticketId) ? ResponseEntity.noContent().build()
-                : ResponseEntity.notFound().build();
+        rideDispatcherService.cancelRide(ticketId);
+        return ResponseEntity.noContent().build();
     }
 }

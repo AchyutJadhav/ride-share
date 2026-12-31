@@ -4,3 +4,26 @@
 2026-12-29 08:30:27 INFO  Started RideShareSpringBootApplication in 7.123 seconds (process running for 8.337)
 2026-12-29 08:31:08 INFO  [LAZY INIT] SurgePricingEngine initialized with 1.5x multiplier...
 2026-12-29 08:31:08 INFO  [AUDIT] Saved ride ticket cd57a879 (Auto Rickshaw) for ₹253.5
+2026-12-31 20:42:21 INFO  Starting RideShareSpringBootApplication using Java 21.0.7 with PID 21968 (D:\Springboot\ride-share-spring-boot\target\classes started by achyu in D:\Springboot\ride-share-spring-boot)
+2026-12-31 20:42:21 INFO  No active profile set, falling back to 1 default profile: "default"
+2026-12-31 20:43:10 INFO  Starting RideShareSpringBootApplication using Java 21.0.7 with PID 11768 (D:\Springboot\ride-share-spring-boot\target\classes started by achyu in D:\Springboot\ride-share-spring-boot)
+2026-12-31 20:43:10 INFO  No active profile set, falling back to 1 default profile: "default"
+2026-12-31 20:43:15 INFO  [POST-CONSTRUCT] RideDispatcherService ready for city: 25.0 (Booking fee: ₹{})Navi Mumabai
+2026-12-31 20:43:15 INFO  Started RideShareSpringBootApplication in 5.966 seconds (process running for 6.81)
+2026-12-31 20:45:40 INFO  [AUDIT] Cancelled ride ticket 9a397c2d
+2026-12-31 20:45:58 INFO  [LAZY INIT] SurgePricingEngine initialized with 1.5x multiplier...
+2026-12-31 20:45:58 INFO  [AUDIT] Saved ride ticket 19712fe3 (Auto Rickshaw) for ₹253.5
+2026-12-31 22:53:45 INFO  Starting RideShareSpringBootApplication using Java 21.0.7 with PID 23464 (D:\Springboot\ride-share-spring-boot\target\classes started by achyu in D:\Springboot\ride-share-spring-boot)
+2026-12-31 22:53:45 INFO  No active profile set, falling back to 1 default profile: "default"
+2026-12-31 22:53:52 INFO  [POST-CONSTRUCT] RideDispatcherService ready for city: 25.0 (Booking fee: ₹{})Navi Mumabai
+2026-12-31 22:53:53 INFO  Started RideShareSpringBootApplication in 8.28 seconds (process running for 9.608)
+2026-12-31 22:55:38 INFO  [LAZY INIT] SurgePricingEngine initialized with 1.5x multiplier...
+2026-12-31 22:55:38 INFO  [AUDIT] Saved ride ticket 3262b9ba (Auto Rickshaw) for ₹2.2574815683374814E38
+2026-12-31 22:56:00 INFO  [AUDIT] Saved ride ticket e0f876d0 (Auto Rickshaw) for ₹-142.5
+2026-12-31 22:58:33 INFO  [AUDIT] Saved ride ticket f160a9cb (Auto Rickshaw) for ₹-142.5
+2026-12-31 22:58:51 INFO  [AUDIT] Saved ride ticket 684931d4 (Auto Rickshaw) for ₹-142.5
+2026-12-31 22:59:04 INFO  [AUDIT] Saved ride ticket f765cbbd (Auto Rickshaw) for ₹-142.5
+2026-12-31 22:59:15 INFO  Starting RideShareSpringBootApplication using Java 21.0.7 with PID 9272 (D:\Springboot\ride-share-spring-boot\target\classes started by achyu in D:\Springboot\ride-share-spring-boot)
+2026-12-31 22:59:15 INFO  No active profile set, falling back to 1 default profile: "default"
+2026-12-31 22:59:22 INFO  [POST-CONSTRUCT] RideDispatcherService ready for city: 25.0 (Booking fee: ₹{})Navi Mumabai
+2026-12-31 22:59:22 INFO  Started RideShareSpringBootApplication in 7.399 seconds (process running for 8.636)

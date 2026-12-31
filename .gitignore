@@ -19,3 +19,5 @@ target/
 
 application-local.properties
 src/main/resources/application-local.properties
+# Ignore properties files with DB credentials
+src/main/resources/application.properties

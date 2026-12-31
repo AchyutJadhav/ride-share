@@ -1,7 +1,6 @@
 package com.example.ridesharespringboot.service;
 
 import java.util.List;
-import java.util.Optional;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -12,6 +11,7 @@ import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
 import com.example.ridesharespringboot.config.RideProperties;
+import com.example.ridesharespringboot.exception.RideNotFoundException;
 import com.example.ridesharespringboot.model.RideTicket;
 import com.example.ridesharespringboot.repository.RideTicketRepository;
 
@@ -86,20 +86,22 @@ public class RideDispatcherService {
         return ticketRepository.findByVehicleType(vehicleType);
     }
 
-    public Optional<RideTicket> getRideById(String ticketId) {
-        return ticketRepository.findById(ticketId);
+    public RideTicket getRideById(String ticketId) {
+        return ticketRepository.findById(ticketId).orElseThrow(() -> new RideNotFoundException(ticketId));
     }
 
     public List<RideTicket> getRidesAboveFare(Double minFare){
         return ticketRepository.findByTotalFareGreaterThanEqual(minFare);
     }
 
-    public boolean cancelRide(String ticketId){
+    public void cancelRide(String ticketId){
         if(!ticketRepository.existsById(ticketId)){
-            return false;
+            throw new RideNotFoundException(ticketId);
         }
+
+        //ticketRepository.findById(ticketId).orElseThrow(()-> new RideNotFoundException(ticketId));
+
         ticketRepository.deleteById(ticketId);
         log.info("[AUDIT] Cancelled ride ticket {}", ticketId);
-        return true;
     }
 }
